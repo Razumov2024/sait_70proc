@@ -1,0 +1,96 @@
+.App {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+
+.layout {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  padding: 10px 30px;
+  background-color: #504f4f;
+  box-shadow: rgba(6, 5, 50, 0.1) 0px 4px 30px;
+  z-index: 99;
+}
+
+.layout nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.layout-logo img {
+  height: 40px;
+}
+
+.layout-links {
+  display: flex;
+  gap: 25px;
+}
+
+.layout-links > a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  padding: 10px;
+}
+
+.layout-links > a:hover {
+  color: rgb(216, 93, 22);
+  cursor: pointer;
+}
+
+.layout-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-right: 50px;
+  color: white;
+}
+
+.layout-contact img {
+  height: 20px;
+}
+
+
